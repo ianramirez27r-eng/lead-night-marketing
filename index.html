@@ -3,288 +3,305 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lead Night Marketing | Gestión Ejecutiva, Branding & Posicionamiento Local</title>
-  <meta name="description" content="Lead Night Marketing (@lead_night_marketing) — Estrategia digital, branding ejecutivo, publicidad en redes sociales y analítica real dirigida por el CEO Ian Benjamín Morales Ramírez." />
+  <title>Lead Night Marketing | @lead_night_marketing - Estrategia y Posicionamiento</title>
+  <meta name="description" content="Lead Night Marketing — Gestión integral de marcas, posicionamiento local en Google y Maps, branding ejecutivo, pauta digital y analítica real en CDMX." />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg-matte: #0A0A0A;
-      --card-matte: #121212;
-      --silver-light: #F4F4F5;
-      --silver-mid: #D4D4D8;
-      --silver-dark: #71717A;
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#080808',
+            charcoal: '#111111',
+            graphite: '#1A1A1A',
+            silver: '#E5E7EB',
+            platinum: '#F9FAFB',
+            muted: '#9CA3AF'
+          }
+        }
+      }
     }
+  </script>
+  <style>
     body {
-      background-color: var(--bg-matte);
-      color: var(--silver-light);
+      background-color: #080808;
+      color: #F9FAFB;
       font-family: 'Inter', sans-serif;
     }
-    h1, h2, h3, h4, .font-display {
-      font-family: 'Montserrat', sans-serif;
+    .glass-card {
+      background: rgba(17, 17, 17, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      backdrop-filter: blur(12px);
     }
     .silver-gradient-text {
-      background: linear-gradient(135deg, #FFFFFF 0%, #D4D4D8 45%, #71717A 100%);
+      background: linear-gradient(135deg, #FFFFFF 0%, #A1A1AA 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .silver-border {
-      border: 1px solid rgba(212, 212, 216, 0.16);
+    .btn-primary {
+      background: #F9FAFB;
+      color: #080808;
+      transition: all 0.2s ease;
     }
-    .silver-border-hover:hover {
-      border-color: rgba(244, 244, 245, 0.45);
-      box-shadow: 0 10px 30px -10px rgba(212, 212, 216, 0.12);
-    }
-    .btn-silver {
-      background: linear-gradient(135deg, #F4F4F5 0%, #D4D4D8 50%, #A1A1AA 100%);
-      color: #0A0A0A;
-      transition: all 0.25s ease;
-    }
-    .btn-silver:hover {
-      filter: brightness(1.08);
+    .btn-primary:hover {
+      background: #D1D5DB;
       transform: translateY(-1px);
-      box-shadow: 0 8px 25px rgba(212, 212, 216, 0.25);
     }
-    .glass-nav {
-      background: rgba(10, 10, 10, 0.88);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(212, 212, 216, 0.12);
+    .btn-outline {
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #F9FAFB;
+      transition: all 0.2s ease;
     }
-    .metallic-sheen {
-      background: radial-gradient(circle at top right, rgba(212, 212, 216, 0.08), transparent 60%);
+    .btn-outline:hover {
+      border-color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.06);
     }
   </style>
 </head>
-<body class="antialiased selection:bg-zinc-300 selection:text-black">
+<body class="antialiased selection:bg-white selection:text-black">
 
-  <!-- NAVBAR -->
-  <header class="fixed top-0 inset-x-0 z-40 glass-nav">
+  <!-- Barra de Navegación Superior -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-obsidian/90 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <a href="#inicio" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-zinc-100 via-zinc-400 to-zinc-700 p-[1px]">
-          <div class="w-full h-full bg-[#0A0A0A] rounded-[7px] flex items-center justify-center">
-            <span class="font-display font-black text-lg tracking-tighter silver-gradient-text">LN</span>
-          </div>
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg border border-white/25 bg-charcoal flex items-center justify-center font-display font-bold text-white tracking-wider">
+          LN
         </div>
         <div>
-          <span class="font-display font-extrabold tracking-widest text-sm sm:text-base uppercase text-white block leading-none">LEAD NIGHT</span>
-          <span class="text-[10px] tracking-[0.28em] text-zinc-400 uppercase block mt-1">Marketing</span>
+          <span class="block font-display font-bold text-sm sm:text-base tracking-widest uppercase text-white">Lead Night</span>
+          <span class="block text-[10px] tracking-[0.28em] uppercase text-muted">Marketing</span>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-7 text-xs font-medium uppercase tracking-widest text-zinc-400">
+      <nav class="hidden md:flex items-center gap-8 text-xs font-medium tracking-wider uppercase text-muted">
         <a href="#servicios" class="hover:text-white transition">Servicios</a>
         <a href="#metodologia" class="hover:text-white transition">Metodología</a>
         <a href="#planes" class="hover:text-white transition">Planes</a>
         <a href="#diagnostico" class="hover:text-white transition">Diagnóstico</a>
         <a href="#ecosistema" class="hover:text-white transition">Ecosistema</a>
-        <a href="#ceo" class="hover:text-white transition">CEO</a>
+        <a href="#ceo" class="hover:text-white transition">Dirección</a>
       </nav>
 
-      <a href="https://wa.me/525585808537?text=Hola%20Ian,%20me%20interesa%20una%20asesor%C3%ADa%20con%20Lead%20Night%20Marketing." target="_blank" rel="noopener" class="btn-silver font-display font-bold text-xs uppercase tracking-wider px-5 py-2.5 rounded-md">
+      <a href="https://wa.me/525585808537?text=Hola%2C%20me%20interesa%20agendar%20una%20sesi%C3%B3n%20estrat%C3%A9gica%20con%20Lead%20Night%20Marketing." target="_blank" rel="noopener noreferrer" class="btn-primary px-4 py-2.5 rounded-lg text-xs font-bold tracking-wider uppercase">
         Agendar Sesión
       </a>
     </div>
   </header>
 
-  <!-- HERO SECTION -->
-  <section id="inicio" class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden metallic-sheen">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900/90 silver-border text-xs text-zinc-300 tracking-wider uppercase mb-6">
-          <span class="w-2 h-2 rounded-full bg-zinc-200 animate-pulse"></span>
-          @lead_night_marketing &bull; CDMX &amp; Expansión Digital
-        </div>
-        <h1 class="font-display font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.08] uppercase mb-6">
-          <span class="text-white">Dominio Digital,</span><br />
-          <span class="silver-gradient-text">Branding Ejecutivo</span><br />
-          <span class="text-white">&amp; Analítica Real.</span>
-        </h1>
-        <p class="text-zinc-400 text-base sm:text-lg leading-relaxed max-w-2xl mb-10">
-          Transformamos negocios, proyectos emergentes y marcas consolidadas mediante gestión integral, posicionamiento local estratégico, imagen corporativa y campañas de alto retorno con métricas verificables.
-        </p>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="#diagnostico" class="btn-silver font-display font-bold text-xs sm:text-sm uppercase tracking-wider px-7 py-4 rounded-md">
-            Iniciar Diagnóstico Gratuito
-          </a>
-          <a href="#planes" class="px-7 py-4 rounded-md silver-border text-zinc-200 hover:text-white hover:bg-zinc-900/80 font-display font-bold text-xs sm:text-sm uppercase tracking-wider transition">
-            Explorar Planes
-          </a>
-        </div>
+  <!-- Hero Section -->
+  <section class="relative pt-16 pb-20 sm:pt-24 sm:pb-28 border-b border-white/10 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/15 bg-charcoal text-[11px] font-medium tracking-wider uppercase text-silver mb-8">
+        <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+        @LEAD_NIGHT_MARKETING • CDMX &amp; EXPANSIÓN DIGITAL
       </div>
 
-      <!-- METRICS STRIP -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-16 pt-10 border-t border-zinc-800/80">
-        <div class="p-4 rounded-lg bg-[#121212]/70 silver-border">
-          <p class="font-display font-extrabold text-2xl sm:text-3xl silver-gradient-text">360&deg;</p>
-          <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">Gestión de Marca &amp; Imagen</p>
+      <h1 class="font-display font-bold text-4xl sm:text-6xl lg:text-7xl tracking-tight leading-[1.05] uppercase max-w-4xl silver-gradient-text mb-6">
+        Dominio Digital, Branding Ejecutivo &amp; Analítica Real.
+      </h1>
+
+      <p class="text-muted text-base sm:text-lg max-w-2xl leading-relaxed mb-10">
+        Transformamos negocios, proyectos emergentes y marcas consolidadas mediante gestión integral, posicionamiento local estratégico, imagen corporativa y campañas de alto retorno con métricas verificables.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 mb-16">
+        <a href="#diagnostico" class="btn-primary px-7 py-4 rounded-xl text-xs font-bold tracking-widest uppercase text-center">
+          Iniciar Diagnóstico Gratuito
+        </a>
+        <a href="#planes" class="btn-outline px-7 py-4 rounded-xl text-xs font-bold tracking-widest uppercase text-center">
+          Explorar Planes
+        </a>
+      </div>
+
+      <!-- Indicadores Clave -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="font-display font-bold text-2xl sm:text-3xl text-white mb-1">360°</div>
+          <div class="text-[11px] tracking-wider uppercase text-muted">Gestión de Marca &amp; Imagen</div>
         </div>
-        <div class="p-4 rounded-lg bg-[#121212]/70 silver-border">
-          <p class="font-display font-extrabold text-2xl sm:text-3xl silver-gradient-text">SEO Local</p>
-          <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">Posicionamiento en Google &amp; Maps</p>
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="font-display font-bold text-2xl sm:text-3xl text-white mb-1">SEO Local</div>
+          <div class="text-[11px] tracking-wider uppercase text-muted">Posicionamiento en Google &amp; Maps</div>
         </div>
-        <div class="p-4 rounded-lg bg-[#121212]/70 silver-border">
-          <p class="font-display font-extrabold text-2xl sm:text-3xl silver-gradient-text">ROI Real</p>
-          <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">Analítica Sin Métricas de Vanidad</p>
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="font-display font-bold text-2xl sm:text-3xl text-white mb-1">ROI Real</div>
+          <div class="text-[11px] tracking-wider uppercase text-muted">Analítica sin métricas de vanidad</div>
         </div>
-        <div class="p-4 rounded-lg bg-[#121212]/70 silver-border">
-          <p class="font-display font-extrabold text-2xl sm:text-3xl silver-gradient-text">4 Fases</p>
-          <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">Metodología de Escalamiento</p>
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="font-display font-bold text-2xl sm:text-3xl text-white mb-1">4 Fases</div>
+          <div class="text-[11px] tracking-wider uppercase text-muted">Metodología de Escalamiento</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SERVICIOS -->
-  <section id="servicios" class="py-20 bg-[#0D0D0D] border-t border-zinc-900">
+  <!-- Servicios -->
+  <section id="servicios" class="py-20 border-b border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-14">
-        <span class="text-xs font-display font-bold uppercase tracking-[0.25em] text-zinc-400">Soluciones Estratégicas</span>
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl uppercase text-white mt-2">Servicios de Alto Impacto</h2>
+        <span class="text-xs font-semibold tracking-[0.25em] uppercase text-muted block mb-2">Soluciones Estratégicas</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl uppercase tracking-tight text-white">Servicios de Alto Impacto</h2>
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="bg-[#121212] p-7 rounded-xl silver-border silver-border-hover transition">
-          <div class="w-11 h-11 rounded-lg bg-zinc-900 silver-border flex items-center justify-center text-zinc-200 font-display font-bold mb-5">01</div>
-          <h3 class="font-display font-bold text-lg text-white uppercase mb-3">Gestión &amp; Emprendimientos</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">Estructuración comercial desde cero, arquitectura de oferta, lanzamiento digital y dirección operativa para negocios nuevos o en expansión.</p>
+        <div class="glass-card p-7 rounded-2xl hover:border-white/25 transition">
+          <span class="inline-block px-3 py-1 rounded-md border border-white/15 text-xs font-mono text-white mb-5">01</span>
+          <h3 class="font-display font-bold text-xl uppercase text-white mb-3">Gestión &amp; Emprendimientos</h3>
+          <p class="text-sm text-muted leading-relaxed">Estructuración comercial desde cero, arquitectura de oferta, lanzamiento digital y dirección operativa para negocios nuevos o en expansión.</p>
         </div>
 
-        <div class="bg-[#121212] p-7 rounded-xl silver-border silver-border-hover transition">
-          <div class="w-11 h-11 rounded-lg bg-zinc-900 silver-border flex items-center justify-center text-zinc-200 font-display font-bold mb-5">02</div>
-          <h3 class="font-display font-bold text-lg text-white uppercase mb-3">Posicionamiento Local</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">Optimización avanzada en Google Business Profile, Google Search Console, mapas locales y búsquedas geolocalizadas de alta intención.</p>
+        <div class="glass-card p-7 rounded-2xl hover:border-white/25 transition">
+          <span class="inline-block px-3 py-1 rounded-md border border-white/15 text-xs font-mono text-white mb-5">02</span>
+          <h3 class="font-display font-bold text-xl uppercase text-white mb-3">Posicionamiento Local</h3>
+          <p class="text-sm text-muted leading-relaxed">Optimización avanzada en Google Business Profile, Google Search Console, mapas locales y búsquedas geolocalizadas de alta intención.</p>
         </div>
 
-        <div class="bg-[#121212] p-7 rounded-xl silver-border silver-border-hover transition">
-          <div class="w-11 h-11 rounded-lg bg-zinc-900 silver-border flex items-center justify-center text-zinc-200 font-display font-bold mb-5">03</div>
-          <h3 class="font-display font-bold text-lg text-white uppercase mb-3">Manejo de Imagen &amp; Branding</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">Identidad visual ejecutiva, manuales de marca, papelería corporativa, rediseño estético y coherencia visual en todos tus puntos de contacto.</p>
+        <div class="glass-card p-7 rounded-2xl hover:border-white/25 transition">
+          <span class="inline-block px-3 py-1 rounded-md border border-white/15 text-xs font-mono text-white mb-5">03</span>
+          <h3 class="font-display font-bold text-xl uppercase text-white mb-3">Manejo de Imagen &amp; Branding</h3>
+          <p class="text-sm text-muted leading-relaxed">Identidad visual ejecutiva, manuales de marca, papelería corporativa, rediseño estético y coherencia visual en todos tus puntos de contacto.</p>
         </div>
 
-        <div class="bg-[#121212] p-7 rounded-xl silver-border silver-border-hover transition">
-          <div class="w-11 h-11 rounded-lg bg-zinc-900 silver-border flex items-center justify-center text-zinc-200 font-display font-bold mb-5">04</div>
-          <h3 class="font-display font-bold text-lg text-white uppercase mb-3">Social Ads &amp; Pauta Digital</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">Campañas segmentadas en Meta Ads y TikTok Ads diseñadas para captación directa de clientes, reservas y cierres por WhatsApp.</p>
+        <div class="glass-card p-7 rounded-2xl hover:border-white/25 transition">
+          <span class="inline-block px-3 py-1 rounded-md border border-white/15 text-xs font-mono text-white mb-5">04</span>
+          <h3 class="font-display font-bold text-xl uppercase text-white mb-3">Social Ads &amp; Pauta Digital</h3>
+          <p class="text-sm text-muted leading-relaxed">Campañas segmentadas en Meta Ads y TikTok Ads diseñadas para captación directa de clientes, reservas y cierres por WhatsApp.</p>
         </div>
 
-        <div class="bg-[#121212] p-7 rounded-xl silver-border silver-border-hover transition">
-          <div class="w-11 h-11 rounded-lg bg-zinc-900 silver-border flex items-center justify-center text-zinc-200 font-display font-bold mb-5">05</div>
-          <h3 class="font-display font-bold text-lg text-white uppercase mb-3">Desarrollo Web &amp; Landing Pages</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">Sitios web ultrarrápidos, responsivos y optimizados para conversión con arquitectura SEO técnica y despliegue en la nube.</p>
+        <div class="glass-card p-7 rounded-2xl hover:border-white/25 transition">
+          <span class="inline-block px-3 py-1 rounded-md border border-white/15 text-xs font-mono text-white mb-5">05</span>
+          <h3 class="font-display font-bold text-xl uppercase text-white mb-3">Desarrollo Web &amp; Landing Pages</h3>
+          <p class="text-sm text-muted leading-relaxed">Sitios web ultrarrápidos, responsivos y optimizados para conversión con arquitectura SEO técnica y despliegue en la nube.</p>
         </div>
 
-        <div class="bg-[#121212] p-7 rounded-xl silver-border silver-border-hover transition">
-          <div class="w-11 h-11 rounded-lg bg-zinc-900 silver-border flex items-center justify-center text-zinc-200 font-display font-bold mb-5">06</div>
-          <h3 class="font-display font-bold text-lg text-white uppercase mb-3">Analítica Real &amp; Reportes</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">Tableros de control transparentes con costo por lead, tasa de cierre, tráfico orgánico real y decisiones basadas en datos.</p>
+        <div class="glass-card p-7 rounded-2xl hover:border-white/25 transition">
+          <span class="inline-block px-3 py-1 rounded-md border border-white/15 text-xs font-mono text-white mb-5">06</span>
+          <h3 class="font-display font-bold text-xl uppercase text-white mb-3">Analítica Real &amp; Reportes</h3>
+          <p class="text-sm text-muted leading-relaxed">Tableros de control transparentes con costo por lead, tasa de cierre, tráfico orgánico real y decisiones basadas en datos.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- METODOLOGÍA 4 PASOS -->
-  <section id="metodologia" class="py-20 bg-[#0A0A0A] border-t border-zinc-900">
+  <!-- Metodología -->
+  <section id="metodologia" class="py-20 border-b border-white/10 bg-charcoal/40">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-14">
-        <span class="text-xs font-display font-bold uppercase tracking-[0.25em] text-zinc-400">Proceso Ejecutivo</span>
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl uppercase text-white mt-2">Metodología en 4 Fases</h2>
+        <span class="text-xs font-semibold tracking-[0.25em] uppercase text-muted block mb-2">Proceso Ejecutivo</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl uppercase tracking-tight text-white">Metodología en 4 Fases</h2>
       </div>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="bg-[#121212] p-6 rounded-xl silver-border relative">
-          <span class="font-display font-black text-4xl text-zinc-800 absolute top-4 right-5">01</span>
-          <h3 class="font-display font-bold text-base uppercase text-white mt-4 mb-2">Auditoría &amp; Diagnóstico</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">Evaluamos tu presencia actual, competencia local, embudos de venta y oportunidades inmediatas de posicionamiento.</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="glass-card p-7 rounded-2xl relative overflow-hidden">
+          <span class="absolute top-4 right-5 font-display font-bold text-5xl text-white/5">01</span>
+          <h3 class="font-display font-bold text-lg uppercase text-white mb-3">Auditoría &amp; Diagnóstico</h3>
+          <p class="text-sm text-muted leading-relaxed">Evaluamos tu presencia actual, competencia local, embudos de venta y oportunidades inmediatas de posicionamiento.</p>
         </div>
-        <div class="bg-[#121212] p-6 rounded-xl silver-border relative">
-          <span class="font-display font-black text-4xl text-zinc-800 absolute top-4 right-5">02</span>
-          <h3 class="font-display font-bold text-base uppercase text-white mt-4 mb-2">Arquitectura de Marca</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">Construimos o elevamos tu identidad visual, activos web, perfiles locales y narrativa comercial de alto valor.</p>
+
+        <div class="glass-card p-7 rounded-2xl relative overflow-hidden">
+          <span class="absolute top-4 right-5 font-display font-bold text-5xl text-white/5">02</span>
+          <h3 class="font-display font-bold text-lg uppercase text-white mb-3">Arquitectura de Marca</h3>
+          <p class="text-sm text-muted leading-relaxed">Construimos o elevamos tu identidad visual, activos web, perfiles locales y narrativa comercial de alto valor.</p>
         </div>
-        <div class="bg-[#121212] p-6 rounded-xl silver-border relative">
-          <span class="font-display font-black text-4xl text-zinc-800 absolute top-4 right-5">03</span>
-          <h3 class="font-display font-bold text-base uppercase text-white mt-4 mb-2">Despliegue &amp; Tráfico</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">Activamos campañas de adquisición, contenido estratégico y visibilidad local dirigida a compradores reales.</p>
+
+        <div class="glass-card p-7 rounded-2xl relative overflow-hidden">
+          <span class="absolute top-4 right-5 font-display font-bold text-5xl text-white/5">03</span>
+          <h3 class="font-display font-bold text-lg uppercase text-white mb-3">Despliegue &amp; Tráfico</h3>
+          <p class="text-sm text-muted leading-relaxed">Activamos campañas de adquisición, contenido estratégico y visibilidad local dirigida a compradores reales.</p>
         </div>
-        <div class="bg-[#121212] p-6 rounded-xl silver-border relative">
-          <span class="font-display font-black text-4xl text-zinc-800 absolute top-4 right-5">04</span>
-          <h3 class="font-display font-bold text-base uppercase text-white mt-4 mb-2">Analítica &amp; Escalamiento</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">Medimos conversiones reales, optimizamos presupuestos y escalamos los canales con mayor rentabilidad.</p>
+
+        <div class="glass-card p-7 rounded-2xl relative overflow-hidden">
+          <span class="absolute top-4 right-5 font-display font-bold text-5xl text-white/5">04</span>
+          <h3 class="font-display font-bold text-lg uppercase text-white mb-3">Analítica &amp; Escalamiento</h3>
+          <p class="text-sm text-muted leading-relaxed">Medimos conversiones reales, optimizamos presupuestos y escalamos los canales con mayor rentabilidad.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PLANES -->
-  <section id="planes" class="py-20 bg-[#0D0D0D] border-t border-zinc-900">
+  <!-- Planes Comerciales -->
+  <section id="planes" class="py-20 border-b border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <span class="text-xs font-display font-bold uppercase tracking-[0.25em] text-zinc-400">Inversión Estratégica</span>
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl uppercase text-white mt-2">Planes Comerciales</h2>
-        <p class="text-sm text-zinc-400 mt-3">Selecciona el nivel de acompañamiento diseñado para la etapa actual de tu empresa.</p>
+      <div class="mb-14">
+        <span class="text-xs font-semibold tracking-[0.25em] uppercase text-muted block mb-2">Inversión Estratégica</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl uppercase tracking-tight text-white mb-3">Planes Comerciales</h2>
+        <p class="text-muted text-sm max-w-2xl">Selecciona el nivel de acompañamiento diseñado para la etapa actual de tu empresa.</p>
       </div>
 
-      <div class="grid lg:grid-cols-3 gap-8 items-stretch">
-        <!-- ESENCIAL -->
-        <div class="bg-[#121212] rounded-2xl p-8 silver-border flex flex-col justify-between">
+      <div class="grid lg:grid-cols-3 gap-8">
+        <!-- Plan 01: Esencial -->
+        <div class="glass-card p-8 rounded-2xl flex flex-col justify-between">
           <div>
-            <span class="text-xs font-display font-bold uppercase tracking-widest text-zinc-400">Nivel 01</span>
-            <h3 class="font-display font-extrabold text-2xl text-white uppercase mt-1">Esencial</h3>
-            <p class="text-sm text-zinc-400 mt-2 mb-6">Ideal para emprendimientos y negocios locales que buscan presencia profesional inmediata.</p>
-            <ul class="space-y-3 text-sm text-zinc-300 border-t border-zinc-800 pt-6">
-              <li>&#10003; Auditoría de imagen y presencia digital</li>
-              <li>&#10003; Optimización de Google Business Profile</li>
-              <li>&#10003; Gestión de 2 redes sociales principales</li>
-              <li>&#10003; 8 piezas gráficas ejecutivas al mes</li>
-              <li>&#10003; Reporte mensual de métricas clave</li>
+            <span class="text-xs font-mono tracking-widest uppercase text-muted block mb-2">Nivel 01</span>
+            <h3 class="font-display font-bold text-2xl uppercase text-white mb-3">Esencial</h3>
+            <p class="text-sm text-muted mb-6">Ideal para emprendimientos y negocios locales que buscan presencia profesional inmediata.</p>
+            <div class="text-2xl font-display font-bold text-white mb-6 pb-6 border-b border-white/10">
+              $6,500 MXN <span class="text-xs font-normal text-muted">/ mes</span>
+            </div>
+            <ul class="space-y-3 text-sm text-silver mb-8">
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Auditoría de imagen y presencia digital</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Optimización de Google Business Profile</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Gestión de 2 redes sociales principales</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> 8 piezas gráficas ejecutivas al mes</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Reporte mensual de métricas clave</li>
             </ul>
           </div>
-          <a href="https://wa.me/525585808537?text=Hola%20Ian,%20me%20interesa%20cotizar%20el%20Plan%20Esencial%20de%20Lead%20Night%20Marketing." target="_blank" rel="noopener" class="mt-8 block text-center py-3.5 rounded-md silver-border text-white hover:bg-zinc-900 font-display font-bold text-xs uppercase tracking-wider transition">
+          <a href="https://wa.me/525585808537?text=Hola%2C%20me%20interesa%20contratar%20el%20Plan%20Esencial%20de%20Lead%20Night%20Marketing." target="_blank" rel="noopener noreferrer" class="btn-outline w-full py-3.5 rounded-xl text-xs font-bold tracking-widest uppercase text-center block">
             Solicitar Plan Esencial
           </a>
         </div>
 
-        <!-- CRECIMIENTO -->
-        <div class="bg-[#151515] rounded-2xl p-8 border-2 border-zinc-300 shadow-2xl relative flex flex-col justify-between">
-          <div class="absolute -top-3.5 right-6 bg-zinc-200 text-black font-display font-extrabold text-[10px] uppercase tracking-widest px-3 py-1 rounded-full">
+        <!-- Plan 02: Crecimiento -->
+        <div class="glass-card p-8 rounded-2xl border-white/30 relative flex flex-col justify-between">
+          <div class="absolute -top-3.5 right-6 bg-white text-black text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">
             Más Solicitado
           </div>
           <div>
-            <span class="text-xs font-display font-bold uppercase tracking-widest text-zinc-300">Nivel 02</span>
-            <h3 class="font-display font-extrabold text-2xl text-white uppercase mt-1">Crecimiento</h3>
-            <p class="text-sm text-zinc-400 mt-2 mb-6">Para marcas en expansión que requieren flujo constante de prospectos y posicionamiento sólido.</p>
-            <ul class="space-y-3 text-sm text-zinc-200 border-t border-zinc-800 pt-6">
-              <li>&#10003; Todo lo incluido en Plan Esencial</li>
-              <li>&#10003; Landing Page profesional orientada a conversión</li>
-              <li>&#10003; Gestión de campañas en Meta Ads / TikTok Ads</li>
-              <li>&#10003; 16 piezas gráficas + 4 videos cortos (Reels/TikTok)</li>
-              <li>&#10003; SEO local + indexación en Google Search Console</li>
-              <li>&#10003; Analítica quincenal de ROI y costo por lead</li>
+            <span class="text-xs font-mono tracking-widest uppercase text-muted block mb-2">Nivel 02</span>
+            <h3 class="font-display font-bold text-2xl uppercase text-white mb-3">Crecimiento</h3>
+            <p class="text-sm text-muted mb-6">Para marcas en expansión que requieren flujo constante de prospectos y posicionamiento sólido.</p>
+            <div class="text-2xl font-display font-bold text-white mb-6 pb-6 border-b border-white/10">
+              $12,900 MXN <span class="text-xs font-normal text-muted">/ mes</span>
+            </div>
+            <ul class="space-y-3 text-sm text-silver mb-8">
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Todo lo incluido en Plan Esencial</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Landing Page profesional orientada a conversión</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Gestión de campañas en Meta Ads / TikTok Ads</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> 16 piezas gráficas + 4 videos cortos (Reels/TikTok)</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> SEO local + indexación en Google Search Console</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Analítica quincenal de ROI y costo por lead</li>
             </ul>
           </div>
-          <a href="https://wa.me/525585808537?text=Hola%20Ian,%20me%20interesa%20cotizar%20el%20Plan%20Crecimiento%20de%20Lead%20Night%20Marketing." target="_blank" rel="noopener" class="mt-8 btn-silver block text-center py-3.5 rounded-md font-display font-bold text-xs uppercase tracking-wider">
+          <a href="https://wa.me/525585808537?text=Hola%2C%20me%20interesa%20contratar%20el%20Plan%20Crecimiento%20de%20Lead%20Night%20Marketing." target="_blank" rel="noopener noreferrer" class="btn-primary w-full py-3.5 rounded-xl text-xs font-bold tracking-widest uppercase text-center block">
             Solicitar Plan Crecimiento
           </a>
         </div>
 
-        <!-- CORPORATIVO -->
-        <div class="bg-[#121212] rounded-2xl p-8 silver-border flex flex-col justify-between">
+        <!-- Plan 03: Corporativo -->
+        <div class="glass-card p-8 rounded-2xl flex flex-col justify-between">
           <div>
-            <span class="text-xs font-display font-bold uppercase tracking-widest text-zinc-400">Nivel 03</span>
-            <h3 class="font-display font-extrabold text-2xl text-white uppercase mt-1">Corporativo</h3>
-            <p class="text-sm text-zinc-400 mt-2 mb-6">Dirección comercial y departamento externo de marketing para empresas y eventos de gran escala.</p>
-            <ul class="space-y-3 text-sm text-zinc-300 border-t border-zinc-800 pt-6">
-              <li>&#10003; Rebranding completo y manual de identidad</li>
-              <li>&#10003; Sitio web multipágina o ecosistema a medida</li>
-              <li>&#10003; Pauta multicanal escalable y embudos WhatsApp</li>
-              <li>&#10003; Producción audiovisual y cobertura estratégica</li>
-              <li>&#10003; Consultoría ejecutiva directa con el CEO</li>
+            <span class="text-xs font-mono tracking-widest uppercase text-muted block mb-2">Nivel 03</span>
+            <h3 class="font-display font-bold text-2xl uppercase text-white mb-3">Corporativo</h3>
+            <p class="text-sm text-muted mb-6">Dirección comercial y departamento externo de marketing para empresas y eventos de gran escala.</p>
+            <div class="text-2xl font-display font-bold text-white mb-6 pb-6 border-b border-white/10">
+              $24,500 MXN <span class="text-xs font-normal text-muted">/ mes</span>
+            </div>
+            <ul class="space-y-3 text-sm text-silver mb-8">
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Rebranding completo y manual de identidad</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Sitio web multipágina o ecosistema a medida</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Pauta multicanal escalable y embudos WhatsApp</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Producción audiovisual y cobertura estratégica</li>
+              <li class="flex items-start gap-2.5"><span class="text-white">✓</span> Consultoría ejecutiva directa con el CEO</li>
             </ul>
           </div>
-          <a href="https://wa.me/525585808537?text=Hola%20Ian,%20me%20interesa%20cotizar%20el%20Plan%20Corporativo%20de%20Lead%20Night%20Marketing." target="_blank" rel="noopener" class="mt-8 block text-center py-3.5 rounded-md silver-border text-white hover:bg-zinc-900 font-display font-bold text-xs uppercase tracking-wider transition">
+          <a href="https://wa.me/525585808537?text=Hola%2C%20me%20interesa%20contratar%20el%20Plan%20Corporativo%20de%20Lead%20Night%20Marketing." target="_blank" rel="noopener noreferrer" class="btn-outline w-full py-3.5 rounded-xl text-xs font-bold tracking-widest uppercase text-center block">
             Solicitar Plan Corporativo
           </a>
         </div>
@@ -292,52 +309,52 @@
     </div>
   </section>
 
-  <!-- DIAGNÓSTICO INTERACTIVO -->
-  <section id="diagnostico" class="py-20 bg-[#0A0A0A] border-t border-zinc-900">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-[#121212] rounded-2xl p-8 sm:p-10 silver-border">
-        <span class="text-xs font-display font-bold uppercase tracking-[0.25em] text-zinc-400">Herramienta Ejecutiva</span>
-        <h2 class="font-display font-extrabold text-2xl sm:text-3xl uppercase text-white mt-2">Diagnóstico Rápido de Plan</h2>
-        <p class="text-sm text-zinc-400 mt-2 mb-8">Responde 3 preguntas clave y obtén al instante la recomendación ideal para tu negocio.</p>
+  <!-- Diagnóstico Interactivo -->
+  <section id="diagnostico" class="py-20 border-b border-white/10 bg-charcoal/40">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="glass-card p-8 sm:p-10 rounded-2xl">
+        <span class="text-xs font-semibold tracking-[0.25em] uppercase text-muted block mb-2">Herramienta Ejecutiva</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl uppercase text-white mb-3">Diagnóstico Rápido de Plan</h2>
+        <p class="text-sm text-muted mb-8">Responde 3 preguntas clave y obtén al instante la recomendación ideal para tu negocio.</p>
 
-        <form id="diagnosticForm" class="space-y-6">
+        <div class="space-y-6">
           <div>
-            <label class="block text-xs font-display font-bold uppercase tracking-wider text-zinc-300 mb-2">1. ¿Cuál es la etapa actual de tu proyecto o empresa?</label>
-            <select id="qStage" class="w-full bg-[#0A0A0A] silver-border rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-zinc-400">
-              <option value="1">Emprendimiento nuevo o negocio local iniciando presencia digital</option>
-              <option value="2">Negocio operando que busca más clientes, sitio web y pauta activa</option>
-              <option value="3">Empresa consolidada o proyecto de gran escala buscando dirección 360&deg;</option>
+            <label for="etapa" class="block text-xs font-bold tracking-wider uppercase text-silver mb-2">1. ¿Cuál es la etapa actual de tu proyecto o empresa?</label>
+            <select id="etapa" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-white">
+              <option value="esencial">Emprendimiento nuevo o negocio local en arranque</option>
+              <option value="crecimiento">Negocio activo buscando escalar ventas y clientes</option>
+              <option value="corporativo">Empresa consolidada, venue o marca de alto volumen</option>
             </select>
           </div>
 
           <div>
-            <label class="block text-xs font-display font-bold uppercase tracking-wider text-zinc-300 mb-2">2. ¿Cuál es tu prioridad principal en los próximos 90 días?</label>
-            <select id="qGoal" class="w-full bg-[#0A0A0A] silver-border rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-zinc-400">
-              <option value="1">Ordenar imagen de marca, redes y aparecer en Google Maps</option>
-              <option value="2">Generar prospectos diarios por WhatsApp con campañas y Landing Page</option>
-              <option value="3">Rebranding total, ecosistema web completo y escalamiento agresivo</option>
+            <label for="prioridad" class="block text-xs font-bold tracking-wider uppercase text-silver mb-2">2. ¿Cuál es tu prioridad principal en los próximos 90 días?</label>
+            <select id="prioridad" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-white">
+              <option value="esencial">Ordenar imagen de marca, redes y aparecer en Google Maps</option>
+              <option value="crecimiento">Generar leads diarios con publicidad y página de aterrizaje</option>
+              <option value="corporativo">Rebranding total, producción audiovisual y dirección comercial</option>
             </select>
           </div>
 
           <div>
-            <label class="block text-xs font-display font-bold uppercase tracking-wider text-zinc-300 mb-2">3. ¿Cuentas actualmente con sitio web activo y analítica?</label>
-            <select id="qWeb" class="w-full bg-[#0A0A0A] silver-border rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-zinc-400">
-              <option value="1">No tengo sitio web ni medición de resultados</option>
-              <option value="2">Tengo presencia básica pero necesito optimizar conversión y tráfico</option>
-              <option value="3">Busco infraestructura digital a la medida y reportes ejecutivos</option>
+            <label for="web" class="block text-xs font-bold tracking-wider uppercase text-silver mb-2">3. ¿Cuentas actualmente con sitio web activo y analítica?</label>
+            <select id="web" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-white">
+              <option value="esencial">No tengo sitio web ni medición de resultados</option>
+              <option value="crecimiento">Tengo redes básicas pero necesito web de conversión</option>
+              <option value="corporativo">Sí, busco rediseño integral y automatización avanzada</option>
             </select>
           </div>
 
-          <button type="button" onclick="calculatePlan()" class="btn-silver w-full sm:w-auto font-display font-bold text-xs uppercase tracking-wider px-8 py-4 rounded-md">
+          <button type="button" onclick="calcularPlan()" class="btn-primary w-full py-4 rounded-xl text-xs font-bold tracking-widest uppercase">
             Calcular Mi Plan Ideal
           </button>
-        </form>
+        </div>
 
-        <div id="diagnosticResult" class="hidden mt-8 p-6 rounded-xl bg-[#0A0A0A] border border-zinc-700">
-          <p class="text-xs uppercase tracking-widest text-zinc-400">Resultado del Diagnóstico</p>
-          <h3 id="recTitle" class="font-display font-extrabold text-2xl silver-gradient-text uppercase mt-1"></h3>
-          <p id="recDesc" class="text-sm text-zinc-300 mt-2 leading-relaxed"></p>
-          <a id="recWhatsapp" href="#" target="_blank" rel="noopener" class="mt-5 inline-block btn-silver font-display font-bold text-xs uppercase tracking-wider px-6 py-3 rounded-md">
+        <div id="resultado-diagnostico" class="hidden mt-8 p-6 rounded-xl border border-white/20 bg-obsidian">
+          <div class="text-xs uppercase tracking-widest text-muted mb-1">Recomendación Estratégica</div>
+          <h3 id="plan-titulo" class="font-display font-bold text-xl uppercase text-white mb-2"></h3>
+          <p id="plan-descripcion" class="text-sm text-silver mb-5"></p>
+          <a id="plan-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary inline-block px-6 py-3 rounded-lg text-xs font-bold tracking-wider uppercase">
             Enviar Diagnóstico por WhatsApp
           </a>
         </div>
@@ -345,43 +362,45 @@
     </div>
   </section>
 
-  <!-- ECOSISTEMA & ALIANZAS -->
-  <section id="ecosistema" class="py-20 bg-[#0D0D0D] border-t border-zinc-900">
+  <!-- Ecosistema Empresarial -->
+  <section id="ecosistema" class="py-20 border-b border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="mb-12">
-        <span class="text-xs font-display font-bold uppercase tracking-[0.25em] text-zinc-400">Casos &amp; Alianzas Activas</span>
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl uppercase text-white mt-2">Ecosistema Empresarial</h2>
+      <div class="mb-14">
+        <span class="text-xs font-semibold tracking-[0.25em] uppercase text-muted block mb-2">Casos &amp; Alianzas Activas</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl uppercase tracking-tight text-white">Ecosistema Empresarial</h2>
       </div>
 
       <div class="grid md:grid-cols-2 gap-8">
-        <div class="bg-[#121212] p-8 rounded-2xl silver-border silver-border-hover transition flex flex-col justify-between">
+        <!-- Cúspide -->
+        <div class="glass-card p-8 rounded-2xl flex flex-col justify-between">
           <div>
-            <span class="text-[11px] font-display font-bold uppercase tracking-widest text-zinc-400">Producción &amp; Eventos CDMX</span>
-            <h3 class="font-display font-extrabold text-2xl text-white uppercase mt-2">Cúspide Eventos CDMX</h3>
-            <p class="text-sm text-zinc-400 mt-3 leading-relaxed">
+            <span class="text-xs font-semibold tracking-widest uppercase text-muted block mb-2">Producción &amp; Eventos CDMX</span>
+            <h3 class="font-display font-bold text-2xl uppercase text-white mb-4">Cúspide Eventos CDMX</h3>
+            <p class="text-sm text-muted leading-relaxed mb-8">
               Gestión integral de eventos, banquetes, producción audiovisual y DJs certificados Pioneer en la Ciudad de México. Arquitectura web, identidad de marca y posicionamiento ejecutados bajo estándares de alta gama.
             </p>
           </div>
-          <div class="mt-6 pt-5 border-t border-zinc-800 flex items-center justify-between">
-            <span class="text-xs text-zinc-500">ianramirez27r-eng.github.io/cuspide</span>
-            <a href="https://ianramirez27r-eng.github.io/cuspide/" target="_blank" rel="noopener" class="btn-silver font-display font-bold text-xs uppercase tracking-wider px-4 py-2 rounded-md">
-              Visitar Sitio Oficial &rarr;
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-white/10">
+            <span class="text-xs font-mono text-muted">ianramirez27r-eng.github.io/cuspide</span>
+            <a href="https://ianramirez27r-eng.github.io/cuspide" target="_blank" rel="noopener noreferrer" class="btn-primary px-5 py-3 rounded-lg text-xs font-bold tracking-wider uppercase text-center">
+              Visitar Sitio Oficial →
             </a>
           </div>
         </div>
 
-        <div class="bg-[#121212] p-8 rounded-2xl silver-border silver-border-hover transition flex flex-col justify-between">
+        <!-- Chinampa El Refugio -->
+        <div class="glass-card p-8 rounded-2xl flex flex-col justify-between">
           <div>
-            <span class="text-[11px] font-display font-bold uppercase tracking-widest text-zinc-400">Venue &amp; Experiencias Xochimilco</span>
-            <h3 class="font-display font-extrabold text-2xl text-white uppercase mt-2">Chinampa El Refugio</h3>
-            <p class="text-sm text-zinc-400 mt-3 leading-relaxed">
+            <span class="text-xs font-semibold tracking-widest uppercase text-muted block mb-2">Venue &amp; Experiencias Xochimilco</span>
+            <h3 class="font-display font-bold text-2xl uppercase text-white mb-4">Chinampa El Refugio</h3>
+            <p class="text-sm text-muted leading-relaxed mb-8">
               Sede exclusiva en Barrio San Cristóbal, Xochimilco para música en vivo, cine al aire libre, camping y kayak al amanecer. Operación cultural y producción junto a Jazmín Huerta Ávalos.
             </p>
           </div>
-          <div class="mt-6 pt-5 border-t border-zinc-800 flex items-center justify-between">
-            <span class="text-xs text-zinc-500">chinampa-y-eventos.netlify.app</span>
-            <a href="https://chinampa-y-eventos.netlify.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-md silver-border text-zinc-200 hover:text-white hover:bg-zinc-900 font-display font-bold text-xs uppercase tracking-wider transition">
-              Explorar Venue &rarr;
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-white/10">
+            <span class="text-xs font-mono text-muted">chinampa-y-eventos.netlify.app</span>
+            <a href="https://chinampa-y-eventos.netlify.app" target="_blank" rel="noopener noreferrer" class="btn-outline px-5 py-3 rounded-lg text-xs font-bold tracking-wider uppercase text-center">
+              Explorar Venue →
             </a>
           </div>
         </div>
@@ -389,50 +408,56 @@
     </div>
   </section>
 
-  <!-- CEO & LIDERAZGO -->
-  <section id="ceo" class="py-20 bg-[#0A0A0A] border-t border-zinc-900">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-[#121212] rounded-2xl p-8 sm:p-12 silver-border grid lg:grid-cols-12 gap-10 items-center">
-        <!-- CEO PHOTO -->
-        <div class="lg:col-span-5 flex flex-col items-center">
-          <div class="w-64 sm:w-72 aspect-[3/4] rounded-2xl overflow-hidden border-2 border-zinc-400/50 shadow-2xl bg-[#0A0A0A] relative">
-            <img id="ceoPortrait" src="ceo.jpg" alt="Ian Benjamín Morales Ramírez - CEO Lead Night Marketing" class="w-full h-full object-cover object-top" />
+  <!-- Dirección General / CEO -->
+  <section id="ceo" class="py-20 border-b border-white/10 bg-charcoal/40">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="glass-card p-8 sm:p-12 rounded-3xl grid md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-5">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden border border-white/15 bg-obsidian">
+            <img src="ceo.jpg" alt="Ian Benjamín Morales Ramírez - CEO Lead Night Marketing" class="w-full h-full object-cover object-top" />
           </div>
-          <label for="uploadCeoPhoto" class="mt-4 cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-md silver-border text-xs text-zinc-300 hover:text-white hover:bg-zinc-900 transition">
-            <span>Cambiar fotografía</span>
-            <input id="uploadCeoPhoto" type="file" accept="image/*" class="hidden" onchange="previewCeoImage(event)" />
-          </label>
         </div>
 
-        <!-- CEO BIO -->
-        <div class="lg:col-span-7">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 silver-border text-[11px] font-display font-bold uppercase tracking-widest text-zinc-300 mb-4">
+        <div class="md:col-span-7">
+          <span class="inline-block px-3 py-1 rounded-full border border-white/15 text-[11px] font-semibold tracking-widest uppercase text-silver mb-4">
             Fundador &amp; Director General
-          </div>
-          <h2 class="font-display font-black text-3xl sm:text-4xl uppercase text-white">Ian Benjamín Morales Ramírez</h2>
-          <p class="text-sm font-medium text-zinc-400 uppercase tracking-widest mt-1">CEO &mdash; Lead Night Marketing &bull; Cúspide Eventos CDMX</p>
-
-          <p class="text-zinc-300 text-sm sm:text-base leading-relaxed mt-6">
+          </span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl uppercase text-white mb-2">
+            Ian Benjamín Morales Ramírez
+          </h2>
+          <p class="text-xs font-semibold tracking-widest uppercase text-muted mb-6">
+            CEO — Lead Night Marketing • Cúspide Eventos CDMX
+          </p>
+          <p class="text-sm text-silver leading-relaxed mb-8">
             Empresario y estratega digital basado en la Ciudad de México. Especializado en estructuración de marcas, posicionamiento local de alto rendimiento, producción de eventos y sistemas comerciales medibles que convierten visibilidad en facturación real.
           </p>
 
-          <div class="grid sm:grid-cols-2 gap-4 mt-7 pt-6 border-t border-zinc-800 text-xs text-zinc-300">
+          <div class="space-y-4 mb-8 pt-6 border-t border-white/10">
             <div>
-              <span class="text-zinc-500 uppercase block mb-1">Contacto Directo</span>
-              <a href="tel:+525585808537" class="hover:text-white font-medium block">55 85 80 85 37</a>
-              <a href="mailto:ianramirez27r@gmail.com" class="hover:text-white text-zinc-400 block mt-0.5">ianramirez27r@gmail.com</a>
+              <span class="block text-[10px] font-bold tracking-widest uppercase text-muted mb-1">Contacto Directo &amp; WhatsApp</span>
+              <div class="flex flex-wrap gap-3 text-sm font-mono text-white">
+                <a href="https://wa.me/525585808537" target="_blank" rel="noopener noreferrer" class="hover:underline">55 85 80 85 37</a>
+                <span class="text-muted">•</span>
+                <a href="https://wa.me/527202973916" target="_blank" rel="noopener noreferrer" class="hover:underline">720 297 3916</a>
+                <span class="text-muted">•</span>
+                <a href="mailto:ianramirez27r@gmail.com" class="hover:underline">ianramirez27r@gmail.com</a>
+              </div>
             </div>
+
             <div>
-              <span class="text-zinc-500 uppercase block mb-1">Redes Oficiales del CEO</span>
-              <div class="flex flex-wrap gap-3 mt-1">
-                <a href="https://www.facebook.com/search/top?q=Ian%20Mrz" target="_blank" rel="noopener" class="px-3 py-1.5 rounded bg-zinc-900 silver-border hover:border-zinc-400 text-zinc-200 transition">
-                  Facebook: Ian Mrz
+              <span class="block text-[10px] font-bold tracking-widest uppercase text-muted mb-2">Redes Oficiales</span>
+              <div class="flex flex-wrap gap-2.5">
+                <a href="https://www.instagram.com/lead_night_marketing" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg border border-white/15 bg-obsidian text-xs font-medium text-white hover:border-white transition">
+                  IG Agencia: @lead_night_marketing
                 </a>
-                <a href="https://www.tiktok.com/@ianmrz3" target="_blank" rel="noopener" class="px-3 py-1.5 rounded bg-zinc-900 silver-border hover:border-zinc-400 text-zinc-200 transition">
+                <a href="https://www.instagram.com/ianrmz27" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg border border-white/15 bg-obsidian text-xs font-medium text-white hover:border-white transition">
+                  IG CEO: @ianrmz27
+                </a>
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg border border-white/15 bg-obsidian text-xs font-medium text-white hover:border-white transition">
+                  Facebook: Ian rmz
+                </a>
+                <a href="https://www.tiktok.com/@ianmrz3" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg border border-white/15 bg-obsidian text-xs font-medium text-white hover:border-white transition">
                   TikTok: @ianmrz3
-                </a>
-                <a href="https://www.instagram.com/ian27r" target="_blank" rel="noopener" class="px-3 py-1.5 rounded bg-zinc-900 silver-border hover:border-zinc-400 text-zinc-200 transition">
-                  IG: @ian27r
                 </a>
               </div>
             </div>
@@ -442,112 +467,131 @@
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section class="py-20 bg-[#0D0D0D] border-t border-zinc-900">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="mb-10">
-        <span class="text-xs font-display font-bold uppercase tracking-[0.25em] text-zinc-400">Claridad Operativa</span>
-        <h2 class="font-display font-extrabold text-3xl uppercase text-white mt-2">Preguntas Frecuentes</h2>
+  <!-- Preguntas Frecuentes -->
+  <section id="faq" class="py-20 border-b border-white/10">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <span class="text-xs font-semibold tracking-[0.25em] uppercase text-muted block mb-2">Claridad Operativa</span>
+        <h2 class="font-display font-bold text-3xl uppercase tracking-tight text-white">Preguntas Frecuentes</h2>
       </div>
 
       <div class="space-y-4">
-        <details class="bg-[#121212] p-6 rounded-xl silver-border group" open>
-          <summary class="font-display font-bold text-sm sm:text-base text-white cursor-pointer list-none flex justify-between items-center">
+        <details class="glass-card p-6 rounded-2xl group" open>
+          <summary class="font-display font-bold text-base text-white cursor-pointer list-none flex justify-between items-center">
             <span>¿En cuánto tiempo se ven resultados en posicionamiento local y campañas?</span>
-            <span class="text-zinc-400 group-open:rotate-45 transition">+</span>
+            <span class="text-muted group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="text-sm text-zinc-400 mt-3 leading-relaxed">
+          <p class="text-sm text-muted leading-relaxed mt-4">
             Las campañas de Social Ads generan prospectos desde la primera semana de activación. El posicionamiento orgánico en Google Search y Maps consolida tracción sostenida entre los primeros 30 y 60 días.
           </p>
         </details>
 
-        <details class="bg-[#121212] p-6 rounded-xl silver-border group">
-          <summary class="font-display font-bold text-sm sm:text-base text-white cursor-pointer list-none flex justify-between items-center">
+        <details class="glass-card p-6 rounded-2xl group">
+          <summary class="font-display font-bold text-base text-white cursor-pointer list-none flex justify-between items-center">
             <span>¿El presupuesto de pauta publicitaria está incluido en los planes?</span>
-            <span class="text-zinc-400 group-open:rotate-45 transition">+</span>
+            <span class="text-muted group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="text-sm text-zinc-400 mt-3 leading-relaxed">
-            La inversión directa en plataformas (Meta/TikTok/Google) se paga directamente desde tu cuenta publicitaria para garantizar total transparencia y propiedad de tus activos de datos.
+          <p class="text-sm text-muted leading-relaxed mt-4">
+            Los honorarios cubren estrategia, diseño, configuración, segmentación y optimización continua. La inversión directa en Meta o Google Ads se paga directamente a la plataforma desde la cuenta publicitaria del cliente para total transparencia.
           </p>
         </details>
 
-        <details class="bg-[#121212] p-6 rounded-xl silver-border group">
-          <summary class="font-display font-bold text-sm sm:text-base text-white cursor-pointer list-none flex justify-between items-center">
+        <details class="glass-card p-6 rounded-2xl group">
+          <summary class="font-display font-bold text-base text-white cursor-pointer list-none flex justify-between items-center">
             <span>¿Trabajan con negocios físicos y marcas personales fuera de CDMX?</span>
-            <span class="text-zinc-400 group-open:rotate-45 transition">+</span>
+            <span class="text-muted group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="text-sm text-zinc-400 mt-3 leading-relaxed">
-            Sí. Operamos presencialmente en Ciudad de México y de forma remota para proyectos en toda la República Mexicana y mercados internacionales.
+          <p class="text-sm text-muted leading-relaxed mt-4">
+            Sí. Operamos presencialmente en Ciudad de México y de forma remota para marcas, restaurantes, clínicas, venues y empresas en todo México y Latinoamérica.
           </p>
         </details>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="bg-[#080808] border-t border-zinc-900 py-14">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+  <!-- Footer -->
+  <footer class="py-12 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
       <div>
-        <span class="font-display font-black text-lg tracking-widest uppercase text-white">LEAD NIGHT MARKETING</span>
-        <p class="text-xs text-zinc-500 mt-1">Gestión Ejecutiva, Branding &amp; Analítica Real &bull; Ciudad de México</p>
-        <div class="flex flex-wrap gap-4 mt-4 text-xs text-zinc-400">
-          <a href="https://www.instagram.com/lead_night_marketing" target="_blank" rel="noopener" class="hover:text-white transition">Instagram: @lead_night_marketing</a>
-          <span>&bull;</span>
-          <a href="https://www.facebook.com/search/top?q=Ian%20Mrz" target="_blank" rel="noopener" class="hover:text-white transition">Facebook: Ian Mrz</a>
-          <span>&bull;</span>
-          <a href="https://www.tiktok.com/@ianmrz3" target="_blank" rel="noopener" class="hover:text-white transition">TikTok: @ianmrz3</a>
-          <span>&bull;</span>
-          <a href="https://www.instagram.com/ian27r" target="_blank" rel="noopener" class="hover:text-white transition">IG CEO: @ian27r</a>
-        </div>
+        <div class="font-display font-bold text-sm tracking-widest uppercase text-white">Lead Night Marketing</div>
+        <div class="text-xs text-muted mt-1">© 2026 Lead Night Marketing. Todos los derechos reservados. Dirección General: Ian Benjamín Morales Ramírez.</div>
       </div>
 
-      <div class="text-xs text-zinc-500 md:text-right">
-        <p>&copy; 2026 Lead Night Marketing. Todos los derechos reservados.</p>
-        <p class="mt-1">Dirección General: Ian Benjamín Morales Ramírez</p>
+      <div class="flex flex-wrap gap-4 text-xs text-muted">
+        <a href="https://wa.me/525585808537" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">WhatsApp 1: 55 85 80 85 37</a>
+        <a href="https://wa.me/527202973916" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">WhatsApp 2: 720 297 3916</a>
       </div>
     </div>
   </footer>
 
-  <!-- BOTÓN FLOTANTE ÚNICO DE WHATSAPP -->
-  <a href="https://wa.me/525585808537?text=Hola%20Ian,%20vengo%20de%20la%20p%C3%A1gina%20de%20Lead%20Night%20Marketing." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center hover:scale-105 transition">
-    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
-      <path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.49 0 .14 5.35.14 11.93c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 005.78 1.48h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.19-1.24-6.19-3.49-8.42zM12.08 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.45-4.44 9.86-9.91 9.86zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
-    </svg>
-  </a>
+  <!-- Botón Flotante Único de WhatsApp con Selector de Líneas -->
+  <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+    <div id="wa-menu" class="hidden mb-3 w-72 rounded-2xl border border-white/20 bg-charcoal/95 backdrop-blur-xl p-4 shadow-2xl">
+      <div class="text-[11px] font-bold tracking-widest uppercase text-muted mb-1">Atención Ejecutiva Directa</div>
+      <p class="text-xs text-silver mb-3">Selecciona una línea de WhatsApp:</p>
+      <div class="space-y-2">
+        <a href="https://wa.me/525585808537?text=Hola%20Lead%20Night%20Marketing%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener noreferrer" class="flex items-center justify-between w-full px-3.5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition">
+          <span>Línea Principal</span>
+          <span class="font-mono">55 85 80 85 37</span>
+        </a>
+        <a href="https://wa.me/527202973916?text=Hola%20Lead%20Night%20Marketing%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener noreferrer" class="flex items-center justify-between w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/15 hover:border-emerald-400 text-white text-xs font-bold transition">
+          <span>Línea Alterna</span>
+          <span class="font-mono">720 297 3916</span>
+        </a>
+      </div>
+    </div>
+
+    <button type="button" onclick="toggleWhatsAppMenu()" aria-label="Contactar por WhatsApp" class="flex items-center gap-3 bg-emerald-500 hover:bg-emerald-400 text-black font-bold px-5 py-3.5 rounded-full shadow-2xl transition transform hover:scale-105">
+      <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.88 11.88 0 005.76 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 6.99c0 5.45-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+      </svg>
+      <span class="text-xs uppercase tracking-wider">WhatsApp</span>
+    </button>
+  </div>
 
   <script>
-    function calculatePlan() {
-      const s = parseInt(document.getElementById('qStage').value, 10);
-      const g = parseInt(document.getElementById('qGoal').value, 10);
-      const w = parseInt(document.getElementById('qWeb').value, 10);
-      const total = s + g + w;
-
-      let planName = 'Plan Esencial';
-      let planDesc = 'Tu prioridad inmediata es estructurar una imagen ejecutiva sólida, optimizar tu ficha en Google Business Profile y establecer presencia constante en redes sociales.';
-
-      if (total >= 5 && total <= 7) {
-        planName = 'Plan Crecimiento';
-        planDesc = 'Tu negocio está listo para escalar con una Landing Page de alta conversión, campañas segmentadas en Meta/TikTok Ads y analítica real de prospectos.';
-      } else if (total >= 8) {
-        planName = 'Plan Corporativo';
-        planDesc = 'Requieres dirección integral 360°, ecosistema web completo, pauta multicanal escalable y consultoría ejecutiva directa.';
-      }
-
-      document.getElementById('recTitle').textContent = planName;
-      document.getElementById('recDesc').textContent = planDesc;
-      const msg = encodeURIComponent(`Hola Ian, hice el diagnóstico en Lead Night Marketing y mi resultado fue: ${planName}. Me gustaría agendar una sesión.`);
-      document.getElementById('recWhatsapp').href = `https://wa.me/525585808537?text=${msg}`;
-      document.getElementById('diagnosticResult').classList.remove('hidden');
+    function toggleWhatsAppMenu() {
+      const menu = document.getElementById('wa-menu');
+      menu.classList.toggle('hidden');
     }
 
-    function previewCeoImage(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = function(e) {
-        document.getElementById('ceoPortrait').src = e.target.result;
+    function calcularPlan() {
+      const etapa = document.getElementById('etapa').value;
+      const prioridad = document.getElementById('prioridad').value;
+      const web = document.getElementById('web').value;
+
+      const scores = { esencial: 0, crecimiento: 0, corporativo: 0 };
+      scores[etapa]++;
+      scores[prioridad]++;
+      scores[web]++;
+
+      let recomendado = 'crecimiento';
+      if (scores.corporativo >= 2) recomendado = 'corporativo';
+      else if (scores.esencial >= 2) recomendado = 'esencial';
+
+      const detalles = {
+        esencial: {
+          titulo: 'Nivel 01 — Plan Esencial ($6,500 MXN/mes)',
+          desc: 'Ideal para establecer tu imagen ejecutiva, optimizar Google Business Profile y activar presencia constante en redes sociales.'
+        },
+        crecimiento: {
+          titulo: 'Nivel 02 — Plan Crecimiento ($12,900 MXN/mes)',
+          desc: 'La opción óptima para captar clientes diarios mediante Landing Page de conversión, Meta/TikTok Ads y posicionamiento local.'
+        },
+        corporativo: {
+          titulo: 'Nivel 03 — Plan Corporativo ($24,500 MXN/mes)',
+          desc: 'Dirección integral con rebranding, sitio web a medida, pauta multicanal, producción audiovisual y consultoría directa con el CEO.'
+        }
       };
-      reader.readAsDataURL(file);
+
+      const seleccion = detalles[recomendado];
+      document.getElementById('plan-titulo').textContent = seleccion.titulo;
+      document.getElementById('plan-descripcion').textContent = seleccion.desc;
+
+      const msg = encodeURIComponent(`Hola Lead Night Marketing, completé el diagnóstico web y mi resultado fue: ${seleccion.titulo}. Me gustaría agendar una sesión.`);
+      document.getElementById('plan-whatsapp-link').href = `https://wa.me/525585808537?text=${msg}`;
+
+      document.getElementById('resultado-diagnostico').classList.remove('hidden');
     }
   </script>
 </body>
